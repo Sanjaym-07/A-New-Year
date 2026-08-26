@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Digital Bouquet",
+  "description": "An intimate interactive bouquet experience where each flower speaks, invites touch, and builds a personalized bouquet one flower at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
